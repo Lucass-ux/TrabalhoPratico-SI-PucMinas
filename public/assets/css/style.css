@@ -1,0 +1,317 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+h1 {
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08)
+}
+
+.card a {
+    text-decoration: none;
+    color: black;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.8rem;
+}
+
+.card-text {
+    font-size: 1.2rem;
+}
+
+.carousel {
+    width: 60%;
+
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: white;
+}
+
+.aluno .conteudo {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sobre {
+    flex: 1;
+    margin-left: 2rem;
+}
+
+.autoria {
+    flex: 1;
+    min-width: 280px;
+    margin-left: 2rem;
+    margin-right: 2rem;
+
+}
+
+h4 {
+    font-size: 1.4rem;
+    color: rgb(45, 112, 245);
+    font-weight: bold;
+}
+
+h3 {
+    display: inline-block;
+    margin: 0px 20px;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.autoriadados {
+    display: flex;
+    align-items: flex-start;
+    margin: 10px 0;
+    gap: 10px;
+}
+
+.avatar {
+    width: 90px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.dados-aluno p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+
+.redes {
+    color: rgb(45, 112, 245);
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.img_insta {
+    width: 25px;
+}
+
+.conteudo p {
+    font-size: 1.2rem;
+}
+
+#divPesquisa {
+    display: inline-block;
+
+}
+
+#btn_logout {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.login {
+    color: rgb(18, 216, 18);
+}
+
+.logout {
+    color: red;
+}
+
+#btn_logout:hover {
+    opacity: 1;
+}
+
+
+@media (max-width: 1500px) {
+
+    .carousel {
+        width: 50%;
+    }
+
+    .card-title {
+        font-size: 1.8rem;
+    }
+
+    .card-text {
+        font-size: 1.3rem;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    h3 {
+        font-size: 1.9rem;
+    }
+
+    h4 {
+        font-size: 2rem;
+    }
+
+    .pdescricao {
+        font-size: 130%;
+        margin-bottom: 20px;
+    }
+
+    .conteudo p {
+        font-size: 1.5rem;
+    }
+
+    .cabecalho h1 {
+        font-size: 3rem;
+    }
+
+    .sobre h4 {
+        font-size: 1.5rem;
+    }
+
+    .sobre {
+        flex: 1;
+        margin-left: 2rem;
+    }
+
+    .autoria {
+        flex: 1;
+        min-width: 280px;
+        margin-left: 2rem;
+        margin-right: 2rem;
+
+    }
+
+    h4 {
+        font-size: 1.4rem;
+        color: rgb(45, 112, 245);
+        font-weight: bold;
+    }
+
+    .dados-aluno p {
+        margin: 4px 0;
+        font-size: 0.9rem;
+    }
+
+    .sobre p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel {
+        width: 100%;
+    }
+
+    .card-title {
+        font-size: 2.5rem;
+    }
+
+    .card-text {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+
+    h4 {
+        font-size: 2rem;
+    }
+
+    .pdescricao {
+        font-size: 130%;
+        margin-bottom: 20px;
+    }
+
+    .conteudo p {
+        font-size: 1.5rem;
+    }
+
+    .aluno .conteudo {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+
+}
+
+@media (max-width: 480px) {
+    .cabecalho {
+        justify-content: center;
+        padding-left: 0;
+    }
+
+    .carousel {
+        width: 100%;
+    }
+
+    .carousel-caption {
+        font-size: 1rem;
+    }
+
+    .card-title {
+        font-size: 2rem;
+    }
+
+    .card-text {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+
+    h4 {
+        font-size: 2rem;
+    }
+
+    .conteudo p {
+        font-size: 1.5rem;
+    }
+}
+
+@media only screen and (max-device-width: 970px) and (orientation: landscape) {
+    .carousel {
+        width: 70%;
+    }
+
+    p {
+        font-size: 130%;
+    }
+
+    .row-cols-sm-1>* {
+        flex: 0 0 auto;
+        width: 50%;
+    }
+
+    .avatar {
+        width: 20%;
+    }
+}

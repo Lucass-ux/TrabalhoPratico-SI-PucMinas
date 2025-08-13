@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/css/cadastro.css">
+</head>
+
+<body onload="init()">
+
+    <nav class="navbar navbar-dark bg-dark " style="border-radius: 10px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <h1 id="h1turis" style="align-items: center ;">TurisTop</h1>
+                
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menu</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="favoritos.html">Favoritos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cadastro.html" id="linkCadastro">Cadastro de Cidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" id="btn_logout">Login</a>
+                        </li>
+                    </ul>   
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="h1Cad mb-4" id="h1cadcid">Cadastro de Cidades</h1>
+
+        <div class="row mb-3">
+            <div id="msg" class="col-12"></div>
+        </div>
+
+        <form class="row g-3" id="form-cidade">
+            <div class="col-md-1">
+                <label for="inputId" class="form-label">Id</label>
+                <input type="text" class="form-control" id="inputId" placeholder="ID" disabled>
+            </div>
+            <div class="col-md-5">
+                <label class="form-label">Cidade (*)</label>
+                <input type="text" class="form-control" id="inputNome" required placeholder="Informe o nome da cidade">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Descrição</label>
+                <input type="text" class="form-control" id="inputDesc" placeholder="Informe a descrição da cidade">
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Texto</label>
+                <textarea class="form-control" id="inputText" placeholder="Informe o texto da cidade"
+                    rows="3"></textarea>
+            </div>
+
+            <div class="col-md-5">
+                <label class="form-label">Latitude</label>
+                <input type="text" class="form-control" id="inputLat" placeholder="Informe a latitude da cidade">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Longitude</label>
+                <input type="text" class="form-control" id="inputLong" placeholder="Informe a longitude da cidade">
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Imagem 1 (*)</label>
+                <input type="text" class="form-control" id="imagem1" required
+                    placeholder="Img principal ex(https://picsum.photos/400/300)">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Imagem 2 (*)</label>
+                <input type="text" class="form-control" id="imagem2" required
+                    placeholder="Img secundaria ex(https://picsum.photos/400/300)">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Imagem 3 (*)</label>
+                <input type="text" class="form-control" id="imagem3" required
+                    placeholder="Img terciária ex(https://picsum.photos/400/300)">
+            </div>
+
+            <h5 class="mt-3">Pontos Turísticos</h5>
+
+            <div class="col-md-4">
+                <label class="form-label">PT1 Nome (*)</label>
+                <input type="text" class="form-control" id="pontoturistico1" required>
+                <label class="form-label">PT1 Descrição (*)</label>
+                <input type="text" class="form-control" id="pontotnome1" required>
+                <label class="form-label">PT1 Imagem (*)</label>
+                <input type="text" class="form-control" id="imagem4" required
+                    placeholder="ex https://picsum.photos/400/300">
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">PT2 Nome (*)</label>
+                <input type="text" class="form-control" id="pontoturistico2" required>
+                <label class="form-label">PT2 Descrição (*)</label>
+                <input type="text" class="form-control" id="pontotnome2" required>
+                <label class="form-label">PT2 Imagem (*)</label>
+                <input type="text" class="form-control" id="imagem5" required
+                    placeholder="ex https://picsum.photos/400/300">
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">PT3 Nome (*)</label>
+                <input type="text" class="form-control" id="pontoturistico3" required>
+                <label class="form-label">PT3 Descrição (*)</label>
+                <input type="text" class="form-control" id="pontotnome3" required>
+                <label class="form-label">PT3 Imagem (*)</label>
+                <input type="text" class="form-control" id="imagem6" required
+                    placeholder="ex https://picsum.photos/400/300">
+            </div>
+
+            <div class="col-12 d-flex flex-wrap gap-2">
+                <input type="button" class="btn btn-success" id="btnInsert" value="Inserir">
+                <input type="button" class="btn btn-warning" id="btnUpdate" value="Alterar">
+                <input type="button" class="btn btn-danger" id="btnDelete" value="Excluir">
+                <input type="button" class="btn btn-secondary" id="btnClear" value="Limpar Form">
+            </div>
+        </form>
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="table-responsive">
+                    <table id="grid-cidades" class="table table-striped table-hover align-middle">
+                        <colgroup>
+                            <col style="width: 50px;">
+                            <col style="width: 100px;">
+                            <col style="width: 150px;">
+                            <col style="width: 900px;">
+                            <col style="width: 80px;">
+                            <col style="width: 100px;">
+                            <col style="width: 300px;">
+                            <col style="width: 300px;">
+                            <col style="width: 300px;">
+                            <col style="width: 100px;">
+                            <col style="width: 200px;">
+                            <col style="width: 300px;">
+                            <col style="width: 100px;">
+                            <col style="width: 200px;">
+                            <col style="width: 300px;">
+                            <col style="width: 100px;">
+                            <col style="width: 200px;">
+                            <col style="width: 300px;">
+                        </colgroup>
+                        <thead class="table-dark">
+                            <tr>
+                                <th>ID</th>
+                                <th>Título</th>
+                                <th>Descrição</th>
+                                <th>Conteúdo</th>
+                                <th>Latitude</th>
+                                <th>Longitude</th>
+                                <th>Imagem1</th>
+                                <th>Imagem2</th>
+                                <th>Imagem3</th>
+                                <th>PT1 Nome</th>
+                                <th>PT1 Desc</th>
+                                <th>PT1 Img</th>
+                                <th>PT2 Nome</th>
+                                <th>PT2 Desc</th>
+                                <th>PT2 Img</th>
+                                <th>PT3 Nome</th>
+                                <th>PT3 Desc</th>
+                                <th>PT3 Img</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-cidades"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        Copyright 2025 - Todos os direitos reservados TurisTop.com
+    </footer>
+
+    <script src="assets/scripts/app.js"></script>
+</body>
+
+</html>
+
+
+<script src="assets/scripts/app.js"></script>
+<script>
+    function exibeCidades() {
+        const tableCidades = document.getElementById("table-cidades");
+        tableCidades.innerHTML = "";
+
+        readCidade(dados => {
+            for (let i = 0; i < dados.length; i++) {
+                let cidade = dados[i];
+                tableCidades.innerHTML += `<tr>
+                    <td scope="row">${cidade.id}</td>
+                    <td>${cidade.titulo}</td>
+                    <td>${cidade.descricao}</td>
+                    <td style="width: 300px;">${cidade.conteudo}</td>
+                    <td>${cidade.latitude}</td>
+                    <td>${cidade.longitude}</td>
+                    <td><img src="${cidade.imagens?.[0] ?? ''}" width="250"></td>
+                    <td><img src="${cidade.imagens?.[1] ?? ''}" width="250"></td>
+                    <td><img src="${cidade.imagens?.[2] ?? ''}" width="250"></td>
+                    <td>${cidade.pontosTuristicos[0].nome}</td>
+                    <td>${cidade.pontosTuristicos[0].descricao}</td>
+                    <td><img src="${cidade.pontosTuristicos?.[0]?.imagem ?? ''}" width="250"></td>
+                    <td>${cidade.pontosTuristicos[1].nome}</td>
+                    <td>${cidade.pontosTuristicos[1].descricao}</td>
+                    <td><img src="${cidade.pontosTuristicos?.[1]?.imagem ?? ''}" width="250"></td>
+                    <td>${cidade.pontosTuristicos[2].nome}</td>
+                    <td>${cidade.pontosTuristicos[2].descricao}</td>               
+                    <td><img src="${cidade.pontosTuristicos?.[2]?.imagem ?? ''}" width="250"></td>
+                </tr>`;
+            }
+        });
+    }
+
+    function init() {
+        const formCidade = document.getElementById("form-cidade");
+
+        const btnInsert = document.getElementById("btnInsert");
+        btnInsert.addEventListener('click', function () {
+            if (!formCidade.checkValidity()) {
+                displayMessage("Preencha o formulário corretamente.");
+                alert('Preencha todos os itens obrigatórios (*) !')
+                return;
+            }
+
+            let campoTitulo = document.getElementById('inputNome').value;
+            let campoDescricao = document.getElementById('inputDesc').value;
+            let campoConteudo = document.getElementById('inputText').value;
+            let campoLat = document.getElementById('inputLat').value;
+            let campoLong = document.getElementById('inputLong').value;
+
+            let latitude = campoLat ? parseFloat(campoLat) : null;
+            let longitude = campoLong ? parseFloat(campoLong) : null;
+
+            let imagens = [
+                document.getElementById('imagem1').value,
+                document.getElementById('imagem2').value,
+                document.getElementById('imagem3').value
+            ];
+
+            let pontosTuristicos = [{
+                    nome: document.getElementById('pontoturistico1').value,
+                    descricao: document.getElementById('pontotnome1').value,
+                    imagem: document.getElementById('imagem4').value
+                },
+                {
+                    nome: document.getElementById('pontoturistico2').value,
+                    descricao: document.getElementById('pontotnome2').value,
+                    imagem: document.getElementById('imagem5').value
+                },
+                {
+                    nome: document.getElementById('pontoturistico3').value,
+                    descricao: document.getElementById('pontotnome3').value,
+                    imagem: document.getElementById('imagem6').value
+                }
+            ];
+            let cidade = {
+                titulo: campoTitulo,
+                descricao: campoDescricao,
+                conteudo: campoConteudo,
+                latitude: latitude,
+                longitude: longitude,
+                imagens: imagens,
+                pontosTuristicos: pontosTuristicos
+            };
+
+
+            createCidade(cidade, exibeCidades);
+            formCidade.reset();
+        });
+
+        const btnUpdate = document.getElementById("btnUpdate");
+        btnUpdate.addEventListener('click', function () {
+            let campoId = document.getElementById("inputId").value;
+            if (campoId === "") {
+                displayMessage("Selecione antes uma cidade para ser alterada.");
+                return;
+            }
+
+            let campoTitulo = document.getElementById('inputNome').value;
+            let campoDescricao = document.getElementById('inputDesc').value;
+            let campoConteudo = document.getElementById('inputText').value;
+            let campoLat = document.getElementById('inputLat').value;
+            let campoLong = document.getElementById('inputLong').value;
+
+            let latitude = campoLat ? parseFloat(campoLat) : null;
+            let longitude = campoLong ? parseFloat(campoLong) : null;
+
+            let imagens = [
+                document.getElementById('imagem1').value,
+                document.getElementById('imagem2').value,
+                document.getElementById('imagem3').value
+            ];
+
+            let pontosTuristicos = [{
+                    nome: document.getElementById('pontoturistico1').value,
+                    descricao: document.getElementById('pontotnome1').value,
+                    imagem: document.getElementById('imagem4').value
+                },
+                {
+                    nome: document.getElementById('pontoturistico2').value,
+                    descricao: document.getElementById('pontotnome2').value,
+                    imagem: document.getElementById('imagem5').value
+                },
+                {
+                    nome: document.getElementById('pontoturistico3').value,
+                    descricao: document.getElementById('pontotnome3').value,
+                    imagem: document.getElementById('imagem6').value
+                }
+            ];
+            let cidade = {
+                titulo: campoTitulo,
+                descricao: campoDescricao,
+                conteudo: campoConteudo,
+                latitude: latitude,
+                longitude: longitude,
+                imagens: imagens,
+                pontosTuristicos: pontosTuristicos
+            };
+
+            updateCidade(campoId, cidade, exibeCidades);
+            formCidade.reset();
+        });
+
+        const btnDelete = document.getElementById('btnDelete');
+        btnDelete.addEventListener('click', function () {
+            let campoId = document.getElementById('inputId').value;
+            if (campoId === "") {
+                displayMessage("Selecione uma cidade a ser excluída.");
+                return;
+            }
+
+            deleteCidade(campoId, exibeCidades);
+            formCidade.reset();
+        });
+
+        const btnClear = document.getElementById('btnClear');
+        btnClear.addEventListener('click', function () {
+            formCidade.reset();
+        });
+
+        const msg = document.getElementById('msg');
+        msg.addEventListener("DOMSubtreeModified", function (e) {
+            if (e.target.innerHTML == "") return;
+            setTimeout(function () {
+                let alert = msg.getElementsByClassName("alert");
+                if (alert.length > 0) alert[0].remove();
+            }, 5000);
+        });
+
+        const gridCidades = document.getElementById("grid-cidades");
+        gridCidades.addEventListener('click', function (e) {
+            if (e.target.tagName === "TD") {
+                let linhaCidade = e.target.parentNode;
+                let colunas = linhaCidade.querySelectorAll("td");
+
+                document.getElementById('inputId').value = colunas[0].innerText;
+                document.getElementById('inputNome').value = colunas[1].innerText;
+                document.getElementById('inputDesc').value = colunas[2].innerText;
+                document.getElementById('inputText').value = colunas[3].innerText;
+                document.getElementById('inputLat').value = colunas[4].innerText;
+                document.getElementById('inputLong').value = colunas[5].innerText;
+                document.getElementById('imagem1').value = colunas[6].querySelector("img").src;
+                document.getElementById('imagem2').value = colunas[7].querySelector("img").src;
+                document.getElementById('imagem3').value = colunas[8].querySelector("img").src;
+
+                document.getElementById('pontoturistico1').value = colunas[9].innerText;
+                document.getElementById('pontotnome1').value = colunas[10].innerText;
+                document.getElementById('imagem4').value = colunas[11].querySelector("img").src;
+
+                document.getElementById('pontoturistico2').value = colunas[12].innerText;
+                document.getElementById('pontotnome2').value = colunas[13].innerText;
+                document.getElementById('imagem5').value = colunas[14].querySelector("img").src;
+
+                document.getElementById('pontoturistico3').value = colunas[15].innerText;
+                document.getElementById('pontotnome3').value = colunas[16].innerText;
+                document.getElementById('imagem6').value = colunas[17].querySelector("img").src;
+
+            }
+        });
+
+        exibeCidades();
+    }
+</script>
+<script>
+    function getUsuarioCorrente() {
+        return JSON.parse(sessionStorage.getItem('usuarioCorrente')) || null;
+    }
+
+    function logoutUser() {
+        sessionStorage.removeItem('usuarioCorrente');
+        location.reload();
+    }
+
+    function initPage() {
+        const btnLogout = document.getElementById('btn_logout');
+        const usuarioCorrente = getUsuarioCorrente();
+
+        if (usuarioCorrente) {
+            btnLogout.innerText = `Logout (${usuarioCorrente.login})`;
+            btnLogout.classList.remove('login');
+            btnLogout.classList.add('logout');
+            btnLogout.addEventListener('click', logoutUser);
+
+            const linkCadastro = document.getElementById('linkCadastro');
+            if (linkCadastro) {
+                linkCadastro.style.display = usuarioCorrente.admin ? "inline-block" : "none";
+            }
+        } else {
+            btnLogout.innerText = 'Login';
+            btnLogout.classList.remove('logout');
+            btnLogout.classList.add('login');
+            btnLogout.addEventListener('click', () => {
+                window.location.href = 'login.html';
+            });
+
+            const linkCadastro = document.getElementById('linkCadastro');
+            if (linkCadastro) {
+                linkCadastro.style.display = "none";
+            }
+        }
+    }
+
+    window.addEventListener('load', initPage);
+</script>
+
+</body>
+
+</html>

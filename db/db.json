@@ -1,0 +1,224 @@
+{
+  "dados": [
+    {
+      "id": "0",
+      "titulo": "Singapura",
+      "descricao": "Ilha tropical no sudeste da Ásia, conhecida pela sustentabilidade e pela presença de áreas verdes.",
+      "conteudo": "  Singapura é uma mistura vibrante de modernidade, cultura e natureza. Pequena no tamanho, mas gigante em atrações, a cidade-estado encanta visitantes do mundo todo com sua organização impecável e experiências únicas.  Entre os destaques está o icônico Marina Bay Sands, com sua impressionante piscina infinita e vista panorâmica da cidade. Ao lado, o Gardens by the Bay oferece um espetáculo de natureza e tecnologia, com suas árvores artificiais iluminadas e estufas futuristas.  Para quem busca cultura, o Bairro de Chinatown, a Little India e o Kampong Glam mostram a diversidade étnica de Singapura em templos, lojas e sabores autênticos.  O famoso zoológico de Singapura, com seu conceito de “zoo aberto”, é uma ótima opção para famílias, assim como a ilha de Sentosa, onde se encontram praias, parques aquáticos e o Universal Studios Singapore.  Seja para explorar arquitetura moderna, provar comidas incríveis ou relaxar em jardins tropicais, Singapura é um destino que surpreende em cada detalhe.",
+      "latitude": "1.3521",
+      "longitude": "103.8198",
+      "pontosTuristicos": [
+        {
+          "nome": "Marina Bay Sands",
+          "descricao": "Complexo futurista com hotel, shopping, cassino e o icônico SkyPark com vista panorâmica da cidade.",
+          "imagem": "assets/img/marinabaysands.jpg"
+        },
+        {
+          "nome": "Gardens by the Bay",
+          "descricao": "Jardins espetaculares com as Supertrees iluminadas à noite e estufas com plantas do mundo todo.",
+          "imagem": "assets/img/gardensbythebay.jpg"
+        },
+        {
+          "nome": "Merlion Park",
+          "descricao": "Estátua metade peixe, metade leão, símbolo de Singapura, com vista para a Marina Bay.",
+          "imagem": "assets/img/merlionpark.jpg"
+        }
+      ],
+      "imagens": [
+        "assets/img/singapura.jpg",
+        "assets/img/singapura2.jpg",
+        "assets/img/singapura3.jpg"
+      ]
+    },
+    {
+      "id": "1",
+      "titulo": "Ilhas Phi Phi",
+      "descricao": "Arquipélago tailandês famoso por suas águas cristalinas e falésias impressionantes.",
+      "conteudo": "  Localizadas no sul da Tailândia, as Ilhas Phi Phi são um dos destinos mais deslumbrantes do sudeste asiático. Famosas por suas águas cristalinas, falésias de calcário e praias de areia branca, elas oferecem uma experiência única para quem busca natureza, aventura e tranquilidade.  O arquipélago é formado por seis ilhas, sendo Ko Phi Phi Don a maior e única habitada. É lá que estão os hotéis, restaurantes e uma animada vida noturna. Já a pequena e deslumbrante Ko Phi Phi Leh é famosa por abrigar a Maya Bay, cenário do filme A Praia com Leonardo DiCaprio.   Para os aventureiros, mergulhar ou fazer snorkel nas águas das Phi Phi é obrigatório. Os recifes de coral, peixes tropicais e até mesmo tubarões inofensivos tornam o mergulho uma experiência inesquecível.   Passeios de barco, trilhas até mirantes como o Viewpoint, e pores do sol cinematográficos completam a viagem. Seja para relaxar ou explorar, as Ilhas Phi Phi são um verdadeiro cartão-postal da Tailândia.",
+      "latitude": "7.7395",
+      "longitude": "98.7784",
+      "pontosTuristicos": [
+        {
+          "nome": "Maya Bay",
+          "descricao": "Cenário do filme 'A Praia', cercado por falésias e águas azul-turquesa.",
+          "imagem": "assets/img/mayabay.jpg"
+        },
+        {
+          "nome": "Viewpoint de Phi Phi",
+          "descricao": "Mirante com vista panorâmica espetacular das duas baías da ilha principal.",
+          "imagem": "assets/img/viewpoint.jpg"
+        },
+        {
+          "nome": "Viking Cave",
+          "descricao": "Caverna famosa pelas pinturas antigas e pela colheita de ninhos de andorinha.",
+          "imagem": "assets/img/vikingcave.jpg"
+        }
+      ],
+      "imagens": [
+        "assets/img/tailandia.jpg",
+        "assets/img/tailandia2.jpg",
+        "assets/img/tailandia3.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "titulo": "Paris",
+      "descricao": "Cidade Luz, famosa por sua arte, cultura, gastronomia e monumentos históricos.",
+      "conteudo": "  Conhecida como a “Cidade Luz”, Paris encanta com sua elegância, charme histórico e atmosfera romântica. Seja sua primeira ou décima visita, sempre há algo novo a descobrir nas ruas parisienses.   Comece pelo símbolo máximo da cidade: a Torre Eiffel. Suba até o topo para ter uma vista deslumbrante da capital francesa. Logo depois, caminhe pela charmosa Champs-Élysées até o imponente Arco do Triunfo.  Os amantes da arte não podem deixar de visitar o Museu do Louvre, lar da Mona Lisa e de milhares de obras-primas. Outro ponto imperdível é o Musée d'Orsay, famoso por sua coleção impressionista.  Para momentos de contemplação, a Catedral de Notre-Dame, mesmo em restauração, continua sendo um marco da arquitetura gótica. Já o bairro de Montmartre, com suas ruas de paralelepípedo e a Basílica de Sacré-Cœur, oferece um cenário artístico e boêmio.   Por fim, aproveite um passeio às margens do Rio Sena, com suas pontes e livrarias, ou simplesmente relaxe em um café parisiense com uma taça de vinho. Em Paris, cada esquina guarda uma história e uma nova inspiração.",
+      "latitude": "48.8566",
+      "longitude": "2.3522",
+      "pontosTuristicos": [
+        {
+          "nome": "Torre Eiffel",
+          "descricao": "Símbolo icônico de Paris, com vistas espetaculares da cidade.",
+          "imagem": "assets/img/torre.jpg"
+        },
+        {
+          "nome": "Museu do Louvre",
+          "descricao": "Maior museu de arte do mundo, abriga a Mona Lisa e outras obras-primas.",
+          "imagem": "assets/img/louvre.jpg"
+        },
+        {
+          "nome": "Catedral de Notre-Dame",
+          "descricao": "Impressionante catedral gótica com vitrais belíssimos e muita história.",
+          "imagem": "assets/img/catedral.jpg"
+        }
+      ],
+      "imagens": [
+        "assets/img/paris.jpg",
+        "assets/img/paris2.jpg",
+        "assets/img/paris3.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "titulo": "Rio de Janeiro",
+      "descricao": "Cidade brasileira conhecida por suas praias, montanhas e pelo famoso Carnaval.",
+      "conteudo": "Situado entre montanhas, mar e floresta, o Rio de Janeiro é uma das cidades mais deslumbrantes e vibrantes do mundo. Conhecida como a “Cidade Maravilhosa”, encanta moradores e visitantes com sua mistura única de paisagens naturais, vida urbana agitada e cultura contagiante. O Rio abriga ícones mundialmente famosos, como o Cristo Redentor — uma das novas sete maravilhas do mundo — e o Pão de Açúcar, com suas vistas panorâmicas da baía de Guanabara. Suas praias, como Copacabana, Ipanema e Leblon, são cartões-postais onde o sol, a música e o estilo de vida carioca se encontram em perfeita harmonia. Além das belezas naturais, o Rio é um polo cultural efervescente. Da Lapa boêmia aos museus do Centro, passando pelas rodas de samba e os desfiles grandiosos do Carnaval, a cidade pulsa com arte, música e alegria. O espírito acolhedor dos cariocas torna cada visita ainda mais especial. A natureza também se faz presente com força no Parque Nacional da Tijuca — a maior floresta urbana do mundo —, trilhas como a da Pedra da Gávea e cachoeiras escondidas em meio à mata atlântica, que convidam à aventura e ao contato com o verde. O Rio de Janeiro é mais do que um destino turístico: é uma experiência sensorial completa, onde o calor do sol se mistura ao calor humano, e cada esquina revela uma nova paisagem ou emoção. É o lugar ideal para quem busca beleza, cultura e energia inesquecível.",
+      "latitude": "-22.9068",
+      "longitude": "-43.1729",
+      "pontosTuristicos": [
+        {
+          "nome": "Cristo Redentor",
+          "descricao": "Uma das Sete Maravilhas do Mundo Moderno, com vista panorâmica da cidade.",
+          "imagem": "assets/img/cristo.jpg"
+        },
+        {
+          "nome": "Pão de Açúcar",
+          "descricao": "Morro icônico acessível por bondinho, com vistas deslumbrantes do Rio e do mar.",
+          "imagem": "assets/img/paodeacucar.jpg"
+        },
+        {
+          "nome": "Praia de Ipanema",
+          "descricao": " Famosa pelo pôr do sol, o calçadão estiloso e o espírito carioca.",
+          "imagem": "assets/img/ipanema.jpg"
+        }
+      ],
+      "imagens": [
+        "assets/img/rj1.jpg",
+        "assets/img/rj2.jpg",
+        "assets/img/rj3.jpg"
+      ]
+    },
+    {
+      "id": "4",
+      "titulo": "Hoi An",
+      "descricao": "Cidade histórica vietnamita, famosa pela arquitetura preservada e lanternas coloridas.",
+      "conteudo": "  Localizada na costa central do Vietnã, Hoi An é uma charmosa cidade histórica que encanta visitantes com sua arquitetura preservada, ruas de paralelepípedo e atmosfera mágica. Reconhecida como Patrimônio Mundial pela UNESCO, Hoi An é um destino imperdível para quem busca cultura, beleza e tranquilidade.  O destaque da cidade é seu Centro Antigo, onde construções antigas em estilo chinês, japonês e francês contam séculos de história. À noite, as ruas se transformam com a luz suave de lanternas coloridas, criando um cenário encantador que parece saído de um conto de fadas.  Além da beleza arquitetônica, Hoi An oferece experiências únicas como passeios de barco pelo Rio Thu Bon, visitas a templos históricos, e a oportunidade de experimentar a deliciosa culinária vietnamita — incluindo o famoso Cao Lau, prato típico da região.  A cidade também é conhecida pelas suas alfaiatarias artesanais, onde é possível fazer roupas sob medida em poucos dias. E para quem quer relaxar, a praia de An Bang fica a poucos minutos do centro, oferecendo um ótimo equilíbrio entre cultura e descanso.  Hoi An é uma mistura perfeita de tradição, romance e hospitalidade, fazendo dela um dos lugares mais encantadores do Vietnã.",
+      "latitude": "15.8801",
+      "longitude": "108.3380",
+      "pontosTuristicos": [
+        {
+          "nome": "Cidade Antiga de Hoi An",
+          "descricao": "Patrimônio Mundial da UNESCO, com ruas preservadas e edifícios históricos.",
+          "imagem": "assets/img/hoian.jpg"
+        },
+        {
+          "nome": "Ponte Japonesa",
+          "descricao": "Ponte coberta do século XVII, símbolo arquitetônico da cidade.",
+          "imagem": "assets/img/ponte.jpg"
+        },
+        {
+          "nome": "Rio Thu Bon",
+          "descricao": "Rio que atravessa Hoi An, famoso pelos passeios de barco e lanternas que iluminam suas águas à noite.",
+          "imagem": "assets/img/rio.jpg"
+        }
+      ],
+      "imagens": [
+        "assets/img/vietna.jpg",
+        "assets/img/vietna2.jpg",
+        "assets/img/vietna3.jpg"
+      ]
+    },
+    {
+      "id": "5",
+      "titulo": "Tóquio",
+      "descricao": "Capital do Japão, mistura de tradição milenar e inovação futurista.",
+      "conteudo": " Vibrante, moderna e surpreendente, Tóquio é a capital do Japão e uma das cidades mais fascinantes do mundo. Misturando tradição milenar com inovação tecnológica, a metrópole oferece uma experiência urbana única, onde templos antigos convivem com arranha-céus futuristas.  Entre os destaques da cidade estão o histórico Templo Senso-ji, no bairro de Asakusa, os cruzamentos movimentados de Shibuya, os neons pulsantes de Shinjuku e os jardins tranquilos do Palácio Imperial. Cada bairro tem sua personalidade e revela uma faceta diferente do estilo de vida japonês.  A gastronomia em Tóquio é um espetáculo à parte. De izakayas tradicionais a restaurantes com estrelas Michelin, a cidade é um paraíso para os amantes da culinária, com opções que vão do sushi fresco à autêntica sopa de lámen.  Para quem busca cultura pop, Akihabara é o epicentro dos eletrônicos e do universo otaku. Já Harajuku encanta com sua moda excêntrica e juventude criativa. Tóquio também oferece tranquilidade nos parques como o Ueno e experiências únicas como os cafés temáticos e as casas de banho tradicionais (onsen).  Em Tóquio, cada instante é uma descoberta. É uma cidade onde passado e futuro caminham lado a lado, convidando os viajantes a mergulhar em uma cultura rica, acolhedora e inesquecível.",
+      "latitude": "35.6762",
+      "longitude": "139.6503",
+      "pontosTuristicos": [
+        {
+          "nome": "Templo Senso-ji",
+          "descricao": "Templo budista mais antigo de Tóquio, famoso pelo portão Kaminarimon e suas lanternas gigantes.",
+          "imagem": "assets/img/templo.png"
+        },
+        {
+          "nome": "Shibuya Crossing",
+          "descricao": "Cruzamento movimentado, símbolo do dinamismo de Tóquio.",
+          "imagem": "assets/img/crossing.jpg"
+        },
+        {
+          "nome": "Tokyo Skytree",
+          "descricao": "Torre de comunicação com observatório panorâmico e vistas de tirar o fôlego. ",
+          "imagem": "assets/img/skytree.png"
+        }
+      ],
+      "imagens": [
+        "assets/img/tokyo1.jpg",
+        "assets/img/tokyo2.jpg",
+        "assets/img/tokyo3.jpg"
+      ]
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true,
+      "favoritos": [
+        "0",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "id": "2",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com",
+      "admin": false,
+      "favoritos": [
+        "4",
+        "2"
+      ]
+    },
+    {
+      "id": "155f400e-d97d-4273-b22a-ede10480ade2",
+      "login": "lucas",
+      "senha": "123",
+      "nome": "Lucas Loiolla Gomes",
+      "email": "loiollalucas@gmail.com",
+      "admin": false,
+      "favoritos": [
+        "3",
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

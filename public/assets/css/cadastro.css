@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+    margin: 0;
+}
+#h1turis{
+    color: white;
+    font-style: italic ;
+    font-weight: bold;
+    border-radius: 10px;
+}
+#btn_logout {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.login {
+    color: rgb(18, 216, 18);
+}
+
+.logout {
+    color: red;
+}
+
+#btn_logout:hover {
+    opacity: 1;
+}
+.h1Cad{
+    text-align: center;
+    margin: 30px;
+    font-weight: bold;
+}
+
+header h2{
+    padding-right: 0px;
+    display: flex;
+}
+a{
+        text-decoration: none;
+        color: white;
+}
+#btns{
+    display: flex;
+    justify-content: center ;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    gap: 30px;
+    font-size: 1.3rem;
+    
+}
+button{
+    border: none;
+    border-radius: 10px;
+    padding: 7px;
+}
+table{
+    table-layout: fixed;
+    width: 100%;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}

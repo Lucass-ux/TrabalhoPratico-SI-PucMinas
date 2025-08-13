@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes dos Itens</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/detalhes.css">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-dark " style="border-radius: 10px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <h1 style="align-items: center ;">TurisTop</h1>
+
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menu</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="favoritos.html">Favoritos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cadastro.html" id="linkCadastro">Cadastro de Cidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" id="btn_logout">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="tela"></div>
+
+
+    <script>
+        fetch('http://localhost:3000/dados')
+            .then(res => res.json())
+            .then(cidades => {
+                let params = new URLSearchParams(location.search)
+                let id = params.get("id")
+                let cidade = cidades.find(elem => elem.id == id);
+                let tela = document.getElementById('tela')
+                if (cidade) {
+                    tela.innerHTML = `
+            <div class="cidDetalhes">   
+                
+                <div class="text-end" id="btnfav">
+                    <button id="fav-` + cidade.id + `"class="btn btn-sm" onclick="alternarFavorito('` + cidade.id + `')" style="font-size:1.5rem">Favoritar</button>
+                </div>             
+                <div id="carouselExampleIndicators" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="` + cidade.imagens[0] + `" alt="` + cidade.titulo + `" class="d-block w-100">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="` + cidade.imagens[1] + `" class="d-block w-100" alt="` + cidade.titulo + `">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="` + cidade.imagens[2] + `" class="d-block w-100" alt="` + cidade.titulo + `">
+                    </div>
+                    </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+            </div>    
+                <p class="pdescricao">` + cidade.descricao + `</p>
+
+                <h3>Sobre: </h3>
+
+                <div style="border-top: 2px solid black; margin: 2rem 2rem; margin-top: 0rem  ;"></div>
+
+                <p id="pconteudo" >` + cidade.conteudo + `</p>
+
+                <h3 style="margin-bottom: 0rem; margin-top: 5rem">Pontos Turísticos: </h3>
+                
+                <div style="border-top: 2px solid black; margin: 2rem 2rem; margin-top: 0rem  ;"></div>
+
+                <div class="container">
+                <div class="row row-cols-1 row-cols-xxl-3 row-cols-xl-3 row-cols-md-2 row-cols-sm-1 g-5">
+                    <div class="col ">
+                    <div class="card h-100" >
+                        <div class="card-title"><h4><strong>${cidade.pontosTuristicos[0].nome}</strong></h4></div>
+                        <img src="${cidade.pontosTuristicos[0].imagem}" class="card-img-top" alt="${cidade.pontosTuristicos[0].nome}">
+                        <div class="card-body">
+                            <p class="card-text">${cidade.pontosTuristicos[0].descricao}</p>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col ">
+                    <div class="card h-100" >
+                        <div class="card-title"><h4><strong>${cidade.pontosTuristicos[1].nome}</strong></h4></div>
+                        <img src="${cidade.pontosTuristicos[1].imagem}" class="card-img-top" alt="${cidade.pontosTuristicos[1].nome}">
+                        <div class="card-body">
+                            <p class="card-text">${cidade.pontosTuristicos[1].descricao}</p>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col ">
+                    <div class="card " >
+                        <div class="card-title"><h4><strong>${cidade.pontosTuristicos[2].nome}</strong></h4></div>
+                        <img src="${cidade.pontosTuristicos[2].imagem}" class="card-img-top" alt="${cidade.pontosTuristicos[2].nome}">
+                        <div class="card-body">
+                            <p class="card-text">${cidade.pontosTuristicos[2].descricao}</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+
+                <footer>
+                    Copyright 2025 - Todos os direitos reservados TurisTop.com
+                </footer>
+            </div>
+            `;
+                    const usuarioCorrente = JSON.parse(sessionStorage.getItem('usuarioCorrente'));
+                    const btnFavorito = document.getElementById(`fav-${cidade.id}`);
+
+                    if (usuarioCorrente && usuarioCorrente.favoritos.includes(cidade.id)) {
+                        btnFavorito.classList.add('btn-danger');
+                        btnFavorito.classList.remove('btn-outline-danger');
+                        btnFavorito.innerText = "Nos Favoritos ";
+                    } else {
+                        btnFavorito.classList.add('btn-outline-danger');
+                        btnFavorito.classList.remove('btn-danger');
+                        btnFavorito.innerText = "Favoritar ";
+                    }
+
+                } else {
+                    tela.innerHTML = 'Não encontrado'
+                }
+            });
+
+
+        function alternarFavorito(idCidade) {
+            const usuarioCorrente = JSON.parse(sessionStorage.getItem('usuarioCorrente'));
+            if (!usuarioCorrente) {
+                alert("Você precisa estar logado.");
+                return;
+            }
+
+            const userId = usuarioCorrente.id;
+            let favoritos = usuarioCorrente.favoritos || [];
+
+            const index = favoritos.indexOf(idCidade);
+            if (index === -1) {
+                favoritos.push(idCidade);
+            } else {
+                favoritos.splice(index, 1);
+            }
+
+            fetch(`http://localhost:3000/usuarios/${userId}`, {
+                    method: 'PATCH',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        favoritos
+                    })
+                })
+                .then(res => {
+                    if (!res.ok) throw new Error("Erro ao atualizar favoritos.");
+                    return res.json();
+                })
+                .then(() => {
+                    usuarioCorrente.favoritos = favoritos;
+                    sessionStorage.setItem('usuarioCorrente', JSON.stringify(usuarioCorrente));
+
+                    const btn = document.getElementById(`fav-${idCidade}`);
+                    if (favoritos.includes(idCidade)) {
+                        btn.classList.remove('btn-outline-danger');
+                        btn.classList.add('btn-danger');
+                        btn.innerText = "Nos Favoritos ";
+                    } else {
+                        btn.classList.remove('btn-danger');
+                        btn.classList.add('btn-outline-danger');
+                        btn.innerText = "Favoritar ";
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    alert("Erro ao atualizar favoritos.");
+                });
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function getUsuarioCorrente() {
+            return JSON.parse(sessionStorage.getItem('usuarioCorrente')) || null;
+        }
+
+        function logoutUser() {
+            sessionStorage.removeItem('usuarioCorrente');
+            location.reload();
+        }
+
+        function initPage() {
+            const btnLogout = document.getElementById('btn_logout');
+            const usuarioCorrente = getUsuarioCorrente();
+
+            if (usuarioCorrente) {
+                btnLogout.innerText = `Logout (${usuarioCorrente.login})`;
+                btnLogout.classList.remove('login');
+                btnLogout.classList.add('logout');
+                btnLogout.addEventListener('click', logoutUser);
+
+                const linkCadastro = document.getElementById('linkCadastro');
+                if (linkCadastro) {
+                    linkCadastro.style.display = usuarioCorrente.admin ? "inline-block" : "none";
+                }
+            } else {
+                btnLogout.innerText = 'Login';
+                btnLogout.classList.remove('logout');
+                btnLogout.classList.add('login');
+                btnLogout.addEventListener('click', () => {
+                    window.location.href = 'login.html';
+                });
+
+                const linkCadastro = document.getElementById('linkCadastro');
+                if (linkCadastro) {
+                    linkCadastro.style.display = "none";
+                }
+            }
+        }
+
+        window.addEventListener('load', initPage);
+    </script>
+</body>
+
+</html>
